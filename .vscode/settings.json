@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "miniz.h": "c",
+        "curl.h": "c",
+        "wait.h": "c",
+        "stat.h": "c"
+    }
+}
